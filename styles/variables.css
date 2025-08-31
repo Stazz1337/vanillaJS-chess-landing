@@ -1,0 +1,22 @@
+:root {
+  --font-main: 'Golos-Text';
+  --font-accent: 'Merriweather';
+  --font-size-title-content: clamp(2.25rem, 1.8243rem + 1.8163vw, 3.375rem);
+  --font-size-main: clamp(1.125rem, 1.0777rem + 0.2018vw, 1.25rem);
+  --color-main: #313131;
+  --color-links-main: #1f1f1f;
+  --color-links-accent: #fff;
+  --color-accent: #f54932;
+  --color-logo-text: #595653;
+  --color-interactive-element: #3057a2;
+  --color-bg-header: #e9ded4;
+  --color-bg-card-member: #424241;
+  --color-circle-overlay-img: #fbce51;
+  --color-table: #d0d0d0;
+  --color-dots-pogination: #d9d9d9;
+  --color-bttn-disabled: #d6d6d6;
+  --color-transparent: #fff0;
+  --wght-main-text: 400;
+  --header-inline-size: clamp(23.4375rem, 0rem + 100vw, 120rem);
+  --content-inline-size: clamp(21rem, 0.0458rem + 89.4046vw, 76.375rem);
+}

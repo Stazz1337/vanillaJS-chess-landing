@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клуб четырех коней</title>
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/animations.css">
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="header__content">
+        <a class="header__logo" href="#0" aria-hidden="true">
+          <div class="logo-image">
+            <svg xmlns="http://www.w3.org/2000/svg">
+              <use href="./images/logo.svg#logo"></use>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg">
+              <use href="./images/logo.svg#logo"></use>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg">
+              <use href="./images/logo.svg#logo"></use>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg">
+              <use href="./images/logo.svg#logo"></use>
+            </svg>
+          </div>
+          <p class="logo-text"> клуб
+            четырех коней
+          </p>
+        </a>
+        <h1 class="header__title">
+          <span class="header__title-path">
+            Превратите
+          </span>
+          <span class="header__title-path">
+            уездный город
+          </span>
+          <span class="header__title-path">
+            в столицу
+          </span>
+          <span class="header__title-path">
+            земного шара
+          </span>
+        </h1>
+        <p class="header__text">
+          Оплатите взнос на телеграммы для организации Международного васюкинского турнира по шахматам
+        </p>
+        <nav class="header__menu">
+          <ul class="header__links-list">
+            <li class="header__links-list-item">
+              <a 
+                class="header__link link-confirm" href="#lecture" role="button">Поддержать 
+                шахматную мысль</a>
+            </li>
+            <li class="header__links-list-item">
+              <a class="header__link link-details" href="#seance" role="button">Подробнее 
+                о турнире</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header__overlay-images overlay-images" aria-hidden="true">
+        <div class="overlay-images__image circle"></div>
+        <img class="overlay-images__image king" src="./images/header-overlay/king.png" alt="Шахматная фигура: король">
+        <img class="overlay-images__image queen" src="./images/header-overlay/queen.png" alt="Шахматная фигура: ферзь">
+        <img class="overlay-images__image horse" src="./images/header-overlay/horse.png" alt="Шахматная фигура: конь">
+        <img class="overlay-images__image pawn" src="./images/header-overlay/pawn.png" alt="Шахматная фигура: пешка">
+        <img class="overlay-images__image city" src="./images/header-overlay/city.png" alt="Город">
+        <img class="overlay-images__image path" src="./images/header-overlay/path.png" alt="Контур">
+        <img class="overlay-images__image text" src="./images/header-overlay/text.png" alt="Текс">
+      </div>
+      <div class="header__overlay" aria-hidden="true"></div>
+      <div class="running__line header__running__line">
+        <div class="running__line-part running__line-animate">
+          <p class="running__line-text">
+            Дело помощи утопающим — дело рук самих утопающих!
+          </p>
+          <p class="running__line-text">
+            Шахматы двигают вперед не только культуру, но и экономику!
+          </p>
+          <p class="running__line-text">
+            Лед тронулся, господа присяжные заседатели!
+          </p>
+        </div>
+        <div class="running__line-part running__line-animate">
+          <p class="running__line-text">
+            Дело помощи утопающим — дело рук самих утопающих!
+          </p>
+          <p class="running__line-text">
+            Шахматы двигают вперед не только культуру, но и экономику!
+          </p>
+          <p class="running__line-text">
+            Лед тронулся, господа присяжные заседатели!
+          </p>
+        </div>
+      </div>
+    </header>
+    <main class="content">
+      <section class="tournament">
+        <div class="lecture" id="lecture">
+          <p class="tournament__text lecture__text">
+            <span class="lecture__text-start">
+              Чтобы поддержать Международный васюкинский турнир
+            </span>
+            <span class=" lecture__text-end">
+              посетите лекцию на тему: 
+              <span class="text-decor">
+                «Плодотворная дебютная идея»
+              </span>
+            </span>
+          </p>
+          <div class="lecture__container-image">
+            <div class="lecture__overlay" aria-hidden="true"></div>
+            <img class="lecture__image" src="./images/many_chees_players_tournament.png" alt="фото игроков на шахматном турнире, сидящих за игрой">
+          </div>
+        </div>
+        <div class="seance" id="seance">
+          <div class="seance__container-image">
+            <div class="seance__overlay" aria-hidden="true"></div>
+            <img class="seance__image" src="./images/playing-chess-player.jpg" alt="Изображение шахматиста ">
+          </div>
+          <p class="tournament__text seance__text">
+            и Сеанс 
+            <span class="text-decor">
+              одновременной игры в шахматы на 160 досках
+            </span>
+            гроссмейстера О. Бендера
+          </p>
+          <div class="table seance__table">
+            <div class="table__row">
+              <span class="table__text">Место проведения:</span>
+              <span class="table__text">Клуб&nbsp;«Картонажник»</span>
+            </div>
+            <div class="table__row">
+              <span class="table__text">Дата и время мероприятия:</span>
+              <span class="table__text">22 июня 1927 г. в 18:00</span>
+            </div>
+            <div class="table__row">
+              <span class="table__text">Стоимость входных билетов:</span>
+              <span class="table__text">20 коп.</span>
+            </div>
+            <div class="table__row">
+              <span class="table__text">Плата за игру:</span>
+              <span class="table__text">50 коп.</span>
+            </div>
+            <div class="table__row">
+              <span class="table__text">Взнос на телеграммы:</span>
+              <span class="table__text">
+                <span class="strikethrough-text">
+                  100&nbsp;руб.
+                </span> 21 руб. 16 коп.
+              </span>
+            </div>
+          </div>
+          <a class="seance__link-content link-content" href="#0">
+            По всем вопросам обращаться в администрацию к К. Михельсону
+          </a>
+        </div>
+      </section>
+      <section class="stages">
+        <div class="stages__details">
+          <h2 class="title stages__title">Этапы преображения Васюков</h2>
+          <a class="stages__link-content link-content">Будущие источники обогащения васюкинцев</a>
+        </div>
+        <div>
+          <div class="stages__carousel">
+            <ul class="stages__list">
+            </ul>
+          </div>
+          <div class="stages__pogination">
+            <button 
+              class="arrow-button arrow-button-disabled stages__button-left" 
+              type="button" 
+              disabled
+            >
+            </button>
+            <div 
+              class="dots-navigation stages__dots-navigation" 
+              aria-hidden="true"
+            >
+              <div class="dot active">
+              </div>
+              <div class="dot">
+              </div>
+              <div class="dot">
+              </div>
+              <div class="dot">
+              </div>
+              <div class="dot">
+              </div>
+            </div>
+            <button 
+              class="arrow-button arrow-button-right stages__button-right" 
+              type="button"
+            >
+            </button>
+          </div>
+          <img class="image-airplane" 
+            src="./images/airplane.png"
+            alt="Самолет"
+          >
+        </div>
+      </section>
+      <section class="members">
+        <h2 class="title members__title">Участники турнира</h2>
+        <div class="members__pogination">
+          <button class="arrow-button members__button-left" type="button"></button>
+          <p class="members__counter">
+            <span class="members__counter__current"></span>
+            <span class="members__counter__total"></span>
+          </p>
+          <button class="arrow-button arrow-button-right members__button-right" type="button"></button>
+        </div>
+        <div class="members__carousel carousel-members">
+          <div class="carousel-members__inner">
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="running__line footer__running__line">
+        <div class="running__line-part running__line-animate">
+          <p class="running__line-text">
+            Дело помощи утопающим — дело рук самих утопающих!
+          </p>
+          <p class="running__line-text">
+            Шахматы двигают вперед не только культуру, но и экономику!
+          </p>
+          <p class="running__line-text">
+            Лед тронулся, господа присяжные заседатели!
+          </p>
+        </div>
+        <div class="running__line-part running__line-animate">
+          <p class="running__line-text">
+            Дело помощи утопающим — дело рук самих утопающих!
+          </p>
+          <p class="running__line-text">
+            Шахматы двигают вперед не только культуру, но и экономику!
+          </p>
+          <p class="running__line-text">
+            Лед тронулся, господа присяжные заседатели!
+          </p>
+        </div>
+      </div>
+      <p class="footer__text">
+        Все персонажи, события и цитаты являются вымышленными и не принадлежат создателям сайта. 
+        С подробностями можно познакомиться в главе XXXIV романа Ильи Ильфа 
+        и Евгения Петрова «Двенадцать стульев».
+      </p>
+    </footer>
+
+    <template id="stage-card-template">
+      <li class="stages__list-item stage-card">
+        <p class="stage-card__number"></p>
+        <p class ="stage-card__describtion"></p>
+      </li>
+    </template>
+
+    <template id="member-card-template">
+      <div class="members__item carousel-members__item member-card">
+        <div class="member-card__container-image">
+          <svg 
+          class="member-card__image" 
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+          >
+            <use href="./images/chess-player-silhouette.svg#player"></use>
+          </svg>
+        </div>
+        <div class="member-card__info">
+          <h3 class="member-card__title"></h3>
+          <p class="member-card__text"></p>
+        </div>
+        <button type="button" class="member-card__button">Подробнее</button>
+      </div>
+    </template>
+
+    <script type='module' src="./scripts/constants.js"></script>
+    <script type='module' src="./scripts/data.js"></script>
+    <script type='module' src="./scripts/utils.js"></script>
+    <script type='module' src="./scripts/cards.js"></script>
+    <script type='module' src="./scripts/index.js"></script>
+  </body>
+</html>
